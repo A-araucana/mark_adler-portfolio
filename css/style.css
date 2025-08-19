@@ -1,0 +1,203 @@
+/***** NAVBAR *****/
+
+.navbar {
+    background-color: black;
+    border-radius: 0;
+}
+
+/* Navbar title */
+.navbar-default .navbar-brand {
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: "Montserrat";
+}
+
+/* Navbar hover effects */
+.navbar-default .navbar-brand:hover,
+.navbar-default .navbar-brand:focus,
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > li > a:focus {
+    color: #ebd122;
+    text-decoration: none;
+}
+
+/* Navbar links */
+.navbar-default .navbar-nav > li > a {
+    color: #fff;
+    font-size: 12px;
+    padding: 10px;
+    font-family: "Montserrat";
+}
+
+/* Navbar collapsed styles */
+.navbar-toggler {
+    color: #fff;
+    border-color: #fff;
+    background-color: black;
+    border-radius: 4px;
+    border: 1px solid;
+    fill: #fff;
+    font-size: 12px;
+    position: relative;
+    margin-right: 10px;
+    font-family: "Montserrat";
+}
+
+.navbar-toggler:hover,
+.navbar-toggler:focus {
+    background-color: #ebd122;
+    color: #242424;
+    fill: #242424;
+    border-color: #fff;
+
+}
+
+/*** JUMBOTRON ***/
+
+.jumbotron {
+    background-image: url("../assets/jumbotron_image.png");
+    text-align: center;
+    color: #fff;
+    padding: 3%;
+    border-radius: 0px;
+}
+
+.jumbotron h2 {
+    font-size: 24px;
+    font-weight: bold;
+    background-color: rgb(179, 81, 1);
+    width: 40%;
+    height: 100%;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    line-height: 1.4;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+    font-family: "Inconsolata";
+}
+
+.jumbotron p {
+    background-color: rgb(179, 81, 1);
+    font-size: 14px;
+    width: 40%;
+    height: 100%;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    line-height: 1.4;
+    margin-top: 0px;
+    padding-top: 0px;
+    padding-bottom: 5px;
+    font-family: "Montserrat";
+}
+
+.img-responsive{
+    width:100%;
+}
+
+/*** CARD ***/
+
+
+.card {
+    background-color: #fff;
+    border-color: #cccccc;
+    border-width: 1px;
+    width: 100%;
+}
+
+.card:hover {
+    border-color: #ebd122;
+}
+
+.card h4 {
+    font-family: "Montserrat";
+}
+
+.card a {
+    font-family: "Montserrat";
+}
+
+
+.btn {
+    background-color:rgb(179, 81, 1);
+}
+
+/*** Other ***/
+
+.side_image img {
+    max-width: 80%;
+    height: auto;
+} 
+
+/*** 
+// <weight>: Use a value from 200 to 900
+***/
+
+.inconsolata_front> {
+  font-family: "Inconsolata", monospace;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+/*** 
+// <weight>: Use a value from 100 to 900
+***/
+
+.montserrat_font> {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+/*** Basic Text Styles ***/
+
+#about-world {
+    max-width: 100%;
+}
+
+.resume h3 {
+    font-weight: bold;
+}
+
+
+hr {
+    border-color: white;
+    border-width: 2px;
+}
+
+p {
+    font-size: 20px;
+    font-family: "Montserrat";
+}
+
+a {
+    color: rgb(179, 81, 1);
+}
+
+a:hover {
+    color: #ebd122;
+}
+
+ul {
+    font-family: "Montserrat";
+}
+
+.container{
+    padding:25px 0;
+}
+
+body {
+
+    font-family: 'Georgia', serif;
+    background-color: lightgrey;
+    color: #242424;
+}
+
